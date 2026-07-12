@@ -1,0 +1,74 @@
+/* --- Animations --- */
+
+/* Example: Fade-in animation for the promo text */
+.animated-promo h2 {
+    animation: fadeIn 1.5s ease-in-out forwards;
+}
+
+.animated-promo p {
+    animation: fadeIn 2s ease-in-out forwards;
+}
+
+.animated-promo .btn {
+    animation: fadeInUp 2.5s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Example: Pulsing effect for 'Admissions Open' */
+.animated-promo h2 {
+    animation: pulse 2s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.05);
+        opacity: 0.9;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Example: Slide-in for syllabus details */
+.syllabus-details.visible {
+    animation: slideDown 0.5s ease-out forwards;
+}
+
+@keyframes slideDown {
+    from {
+        max-height: 0;
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        max-height: 500px; /* Adjust based on content */
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
